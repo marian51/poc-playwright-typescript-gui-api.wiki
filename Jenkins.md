@@ -81,4 +81,7 @@ Aby poprawnie uruchomić testy w pipelinie Jenkinsa, trzeba wykonać takie kroki
 
 Możliwe, że zapomniałem podać jakiejś informacji typu plugin do zainstalowania, czy komenda do wykonania. Ale ogólny przebieg czynności jest taki, jak podano powyżej.
 
+Staram się imitować działanie Jenkinsa w formie zdalnej, żeby możliwe było korzystanie z webhooków GitHuba. Obecnie (04.07.2024, 15:34) dostęp do Jenkinsa jest możliwy poprzez adres:
+https://fc21-37-109-148-121.ngrok-free.app/
+Ale zmienia się to za każdym razem, jak resetuję kontener ngroka.
 
